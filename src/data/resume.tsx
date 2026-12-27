@@ -278,7 +278,7 @@ export const DATA = {
 	nickname: "Laavesh",
 	name: "Laaveshwaran Parthiban",
 	initials: "LP",
-	url: "https://laavesh.dev",
+	url: "https://laavesh.is-a.dev",
 	image: "/ogtag.png",
 	resume: "/Laaveshwaran_Parthiban_Resume.pdf",
 	location: "Chennai, India",
