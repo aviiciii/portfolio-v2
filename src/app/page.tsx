@@ -6,6 +6,7 @@ import { ResumeCard } from "@/components/resume-card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { DATA, HACKATHON_IMAGES } from "@/data/resume";
+import { asset } from "@/lib/utils";
 import Link from "next/link";
 import Markdown from "react-markdown";
 
@@ -117,7 +118,7 @@ export default function Page() {
         <BlurFade delay={BLUR_FADE_DELAY * 17}>
   <div className="mt-12 flex justify-center">
     <a
-      href={DATA.resume}
+      href={asset(DATA.resume)}
       download
       className="
         inline-flex items-center gap-2 

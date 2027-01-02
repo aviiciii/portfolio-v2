@@ -5,6 +5,12 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
+/** Prefix a root-relative /public path with the deployment base path (e.g. "/portfolio-v2"). */
+export function asset(path?: string) {
+  if (!path || !path.startsWith("/") || path.startsWith("//")) return path;
+  return `${process.env.NEXT_PUBLIC_BASE_PATH || ""}${path}`;
+}
+
 export function formatDate(date: string) {
   let currentDate = new Date().getTime();
   if (!date.includes("T")) {
